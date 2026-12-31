@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 467200,
-    "path": "\\\\?\\C:\\github\\poiesis\\gold-coast-southport-broadwater-pier\\dist\\gold-coast-southport-broadwater-pier.10d",
+    "path": "\\/?/<workspace>/poiesis/gold-coast-southport-broadwater-pier/dist/gold-coast-southport-broadwater-pier.10d",
     "sha256": "f5e5f38c600a2ea9a359f3a812dfb6f39638ec1ea52df18a3d36b9c3ec14e2af"
   },
   "textures": {

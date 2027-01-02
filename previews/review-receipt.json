@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1219520,
-    "path": "\\\\?\\C:\\github\\poiesis\\gold-coast-southport-broadwater-pier\\dist\\gold-coast-southport-broadwater-pier.10d",
+    "path": "gold-coast-southport-broadwater-pier/dist/gold-coast-southport-broadwater-pier.10d",
     "sha256": "c08c365eac1d28ce00c6af9722a8378644f718925ba96a80304853277e5cc773"
   },
   "textures": {
     "asset_key": "outputs/gold-coast-southport-broadwater-pier.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\gold-coast-southport-broadwater-pier\\dist\\gold-coast-southport-broadwater-pier.hmc",
+    "hmc_path": "gold-coast-southport-broadwater-pier/dist/gold-coast-southport-broadwater-pier.hmc",
     "hmc_sha256": "847bbece14476b123d36ef82dbb93fce4503e02227f213a3839e911532eaf3ab",
     "requested": 0,
     "resident": 0
